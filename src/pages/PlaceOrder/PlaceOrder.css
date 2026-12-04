@@ -1,0 +1,239 @@
+.place-order {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 32px;
+  align-items: start;
+  padding-bottom: 20px;
+}
+.place-order-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.place-order-left .page-title {
+  margin-bottom: 4px;
+}
+.place-order-left .card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.block-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.signin-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  background: var(--primary-soft);
+  border: 1px solid #c7d2fe;
+  font-size: 15px;
+}
+.signin-banner .btn {
+  padding: 8px 20px;
+}
+
+/* Payment */
+.pay-methods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.pay-option {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+.pay-option:hover {
+  border-color: #a5b4fc;
+}
+.pay-option.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.pay-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.pay-icon {
+  font-size: 26px;
+}
+.pay-option b {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+}
+.pay-option small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.pay-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 6px;
+  animation: fadeIn 0.3s;
+}
+.hint {
+  font-size: 13px;
+  color: var(--muted);
+  background: #f4f5fa;
+  padding: 10px 12px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+.wallet-toggle {
+  display: flex;
+  gap: 8px;
+}
+.wallet-toggle button {
+  flex: 1;
+  padding: 10px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-weight: 500;
+  background: var(--surface);
+}
+.wallet-toggle button.on {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* Summary */
+.place-order-right {
+  position: sticky;
+  top: 90px;
+  margin-top: 40px;
+}
+.summary-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.summary-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-bottom: 14px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.summary-items li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.summary-items .product-art.sm {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+}
+.summary-items .product-art.sm span {
+  font-size: 1.6rem;
+}
+.summary-items li div {
+  flex: 1;
+  min-width: 0;
+}
+.summary-items p {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.summary-items small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.summary-items b {
+  font-size: 14px;
+  font-weight: 600;
+}
+.summary-card .sum-row {
+  display: flex;
+  justify-content: space-between;
+  color: #4b5160;
+  padding: 7px 0;
+}
+.summary-card .sum-row.discount {
+  color: var(--success);
+}
+.summary-card .sum-row.total {
+  color: var(--text);
+  font-size: 19px;
+  padding-bottom: 16px;
+}
+.summary-card hr {
+  border: none;
+  height: 1px;
+  background: var(--border);
+  margin: 6px 0;
+}
+.pay-btn {
+  padding: 14px;
+}
+.secure-note {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .place-order {
+    grid-template-columns: 1fr;
+  }
+  .place-order-right {
+    position: static;
+    margin-top: 0;
+  }
+}
+@media (max-width: 560px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .pay-methods {
+    grid-template-columns: 1fr;
+  }
+  .pay-option {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+}

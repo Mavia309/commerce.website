@@ -1,0 +1,46 @@
+.newsletter {
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding: clamp(24px, 4vw, 48px);
+  border-radius: 24px;
+  background: linear-gradient(135deg, #312e81, #4f46e5);
+  color: #fff;
+}
+.newsletter h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 600;
+}
+.newsletter p {
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.8);
+}
+.newsletter p b {
+  color: #fdba74;
+}
+.newsletter form {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 460px;
+}
+.newsletter input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 18px;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+@media (max-width: 520px) {
+  .newsletter form {
+    flex-direction: column;
+    max-width: none;
+  }
+}

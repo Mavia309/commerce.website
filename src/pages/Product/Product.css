@@ -1,0 +1,111 @@
+.product-page {
+  padding-top: 28px;
+}
+.crumbs {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.crumbs a:hover {
+  color: var(--primary);
+}
+.crumbs b {
+  color: var(--text);
+  font-weight: 500;
+}
+.product-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 5vw, 56px);
+  align-items: start;
+}
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.product-cat {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.product-info h1 {
+  font-size: clamp(26px, 3.5vw, 38px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
+.product-price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.product-price b {
+  font-size: 34px;
+  font-weight: 600;
+}
+.product-price s {
+  color: var(--muted);
+  font-size: 18px;
+}
+.save-pill {
+  background: #dcfce7;
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+.product-desc {
+  color: #4b5160;
+  line-height: 1.7;
+  font-size: 16px;
+}
+.product-buy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.qty-big button {
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+}
+.qty-big span {
+  min-width: 36px;
+  font-size: 16px;
+}
+.product-perks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 14px;
+  color: #4b5160;
+}
+.related {
+  margin-top: 72px;
+}
+
+@media (max-width: 800px) {
+  .product-main {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .product-perks {
+    grid-template-columns: 1fr;
+  }
+  .product-buy .btn {
+    flex: 1;
+  }
+}

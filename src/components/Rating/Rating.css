@@ -1,0 +1,21 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.rating .stars {
+  color: #f59e0b;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+.rating .stars i {
+  font-style: normal;
+  color: #d9dce6;
+}
+.rating b {
+  font-weight: 600;
+}
+.rating small {
+  color: var(--muted);
+}
